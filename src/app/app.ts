@@ -18,7 +18,7 @@ export class App {
   }
 
   /** Substitua pelo número real com DDI + DDD (somente dígitos). */
-  private readonly whatsappNumber = '5511999999999';
+  private readonly whatsappNumber = '555496513653';
 
   protected readonly navLinks = [
     { href: '#inicio', label: 'Início' },
